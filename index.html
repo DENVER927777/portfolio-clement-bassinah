@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bassinah Clément — Pentester en devenir | Portfolio</title>
-    <meta name="description" content="Portfolio de Clément Bassinah — Étudiant BTS SIO & apprenti pentester. Sécurité offensive, réseaux, systèmes Linux, scripting. Montée en compétences en lab.">
+    <title>Bassinah Clément — Systèmes, réseaux & cloud | Portfolio</title>
+    <meta name="description" content="Portfolio de Clément Bassinah — Étudiant BTS SIO SISR. Réseaux, systèmes, supervision, et cap sur le cloud. Recherche d’alternance pour septembre 2027.">
     <meta property="og:url" content="https://denver927777.github.io/portfolio-clement-bassinah/">
-    <meta property="og:title" content="Bassinah Clément — Apprenti Pentester | BTS SIO">
-    <meta property="og:description" content="Sécurité offensive, réseaux & systèmes. Montée en compétences en lab pentest.">
+    <meta property="og:title" content="Bassinah Clément — Systèmes, réseaux & cloud | BTS SIO">
+    <meta property="og:description" content="Réseaux, systèmes et supervision. Alternance infra / cloud visée en septembre 2027.">
     <meta property="og:type" content="website">
     <meta name="theme-color" content="#05060a">
     <link rel="canonical" href="https://denver927777.github.io/portfolio-clement-bassinah/">
@@ -261,7 +261,7 @@
             position: relative; overflow: hidden;
         }
 
-        /* ============ ABOUT / PENTEST FOCUS ============ */
+        /* ============ ABOUT ============ */
         .about-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 2rem; align-items: stretch; }
         .about-main { padding: 2.5rem; }
         .about-main h3 { font-family: 'Syne', sans-serif; font-size: 1.5rem; color: var(--text-bright); margin-bottom: 1rem; }
@@ -437,11 +437,11 @@
 
 <!-- NAV -->
 <nav>
-    <div class="nav-logo"><span class="dot"></span> B.C // sec</div>
+    <div class="nav-logo"><span class="dot"></span> B.C // infra</div>
     <ul class="nav-links">
         <li><a href="#about">~/about</a></li>
         <li><a href="#competences">~/skills</a></li>
-        <li><a href="#lab">~/lab</a></li>
+        <li><a href="#lab">~/projets</a></li>
         <li><a href="#experience">~/xp</a></li>
         <li><a href="#formation">~/edu</a></li>
         <li><a href="#contact" class="nav-cta">./contact</a></li>
@@ -454,7 +454,7 @@
     <button data-target="hero" data-label="Accueil" class="active"></button>
     <button data-target="about" data-label="À propos"></button>
     <button data-target="competences" data-label="Compétences"></button>
-    <button data-target="lab" data-label="Lab & progression"></button>
+    <button data-target="lab" data-label="Projets & cloud"></button>
     <button data-target="experience" data-label="Expérience"></button>
     <button data-target="formation" data-label="Formation"></button>
     <button data-target="langues" data-label="Langues"></button>
@@ -465,38 +465,38 @@
 <section class="hero" id="hero">
     <div class="hero-grid">
         <div class="hero-text">
-            <div class="hero-tag"><span class="live"></span> EN LAB · MONTÉE EN COMPÉTENCES PENTEST</div>
+            <div class="hero-tag"><span class="live"></span> BTS SIO SISR · CAP SUR LE CLOUD</div>
             <h1>Bassinah<br><span class="accent">Clément</span></h1>
             <div class="hero-role"><span id="roleType"></span><span class="caret"></span></div>
             <p class="hero-subtitle">
-                Étudiant en BTS SIO et <strong style="color:var(--accent)">apprenti pentester</strong>. Je monte en compétences en sécurité offensive sur mon lab personnel : réseaux, systèmes Linux, reconnaissance et exploitation. Passionné de cybersécurité, toujours partant pour de nouveaux défis.
+                Étudiant en BTS SIO option SISR, je construis des bases solides en <strong style="color:var(--accent)">réseaux, systèmes et supervision</strong>, et je me tourne vers le <strong style="color:var(--accent)">cloud</strong>. Je recherche une alternance en administration systèmes, réseaux et cloud pour la rentrée 2027.
             </p>
             <div class="hero-badges">
                 <span class="badge">🎓 Ex-stagiaire IT @ ESSEC</span>
-                <span class="badge">🛡️ Sécurité offensive</span>
-                <span class="badge">🌐 Réseaux</span>
+                <span class="badge">🌐 Réseaux Cisco</span>
+                <span class="badge">📡 Supervision</span>
                 <span class="badge">🐧 Linux</span>
-                <span class="badge">🐍 Python</span>
+                <span class="badge">☁️ Cloud (en apprentissage)</span>
             </div>
             <div class="hero-ctas">
                 <a href="#contact" class="btn-primary">Me contacter →</a>
-                <a href="#lab" class="btn-secondary">Voir mon lab</a>
+                <a href="#lab" class="btn-secondary">Voir mes projets</a>
             </div>
         </div>
         <div class="hero-visual">
             <div class="terminal" id="heroTerminal">
                 <div class="terminal-bar">
                     <span class="tb-dot tb-r"></span><span class="tb-dot tb-y"></span><span class="tb-dot tb-g"></span>
-                    <span class="tb-title">clement@kali: ~</span>
+                    <span class="tb-title">clement@srv-lab: ~</span>
                 </div>
                 <div class="terminal-body">
-                    <div class="t-line"><span class="t-prompt">┌──(</span><span class="t-cmd">clement㉿kali</span><span class="t-prompt">)-[</span><span class="t-dim">~</span><span class="t-prompt">]</span></div>
-                    <div class="t-line"><span class="t-prompt">└─$</span> <span class="t-cmd">whoami</span></div>
-                    <div class="t-line"><span class="t-ok">Bassinah Clément</span> <span class="t-dim">— pentester in training</span></div>
-                    <div class="t-line"><span class="t-prompt">└─$</span> <span class="t-cmd">nmap -sV target.local</span></div>
-                    <div class="t-line"><span class="t-dim">PORT    STATE  SERVICE</span></div>
-                    <div class="t-line">22/tcp  <span class="t-ok">open</span>  ssh · 80/tcp <span class="t-ok">open</span> http</div>
-                    <div class="t-line"><span class="t-warn">●</span> <span class="t-dim">status:</span> <span class="t-ok">en stage · toujours en apprentissage</span></div>
+                    <div class="t-line"><span class="t-prompt">clement@srv-lab:~$</span> <span class="t-cmd">whoami</span></div>
+                    <div class="t-line"><span class="t-ok">Bassinah Clément</span> <span class="t-dim">— futur admin systèmes, réseaux &amp; cloud</span></div>
+                    <div class="t-line"><span class="t-prompt">clement@srv-lab:~$</span> <span class="t-cmd">systemctl is-active nagios postfix dovecot</span></div>
+                    <div class="t-line"><span class="t-ok">active</span> · <span class="t-ok">active</span> · <span class="t-ok">active</span></div>
+                    <div class="t-line"><span class="t-prompt">clement@srv-lab:~$</span> <span class="t-cmd">cat next_step.txt</span></div>
+                    <div class="t-line"><span class="t-dim">cloud · conteneurs · automatisation</span></div>
+                    <div class="t-line"><span class="t-warn">●</span> <span class="t-dim">status:</span> <span class="t-ok">en stage · alternance visée sept. 2027</span></div>
                 </div>
             </div>
         </div>
@@ -507,18 +507,18 @@
 <section class="block reveal" id="about">
     <div class="section-label">// whoami</div>
     <h2 class="section-title">Le profil derrière le terminal</h2>
-    <p class="section-desc">Curieux, rigoureux et accro à la résolution de problèmes. Je transforme ma passion pour la sécurité en compétences concrètes, machine après machine.</p>
+    <p class="section-desc">Curieux, rigoureux et à l'aise sur le terrain. J'aime comprendre comment une infrastructure tient debout, du câble au service.</p>
     <div class="about-grid">
         <div class="glass about-main">
-            <h3>De la curiosité au pentest</h3>
-            <p>J'ai commencé l'informatique par les <strong>réseaux et les systèmes</strong>, puis la sécurité offensive est devenue une évidence. Aujourd'hui je me forme activement au <strong>pentest sur un lab personnel</strong> : machines vulnérables, reconnaissance, exploitation et post-exploitation.</p>
-            <p>Ma démarche : comprendre comment une attaque fonctionne pour mieux <strong>défendre</strong>. Méthodique, je documente chaque manipulation comme un vrai rapport de pentest.</p>
-            <p>Objectif : progresser vite, apprendre au contact des pros et apporter de l'énergie à une équipe sécurité ou IT.</p>
+            <h3>Du réseau vers le cloud</h3>
+            <p>J'ai commencé l'informatique par les <strong>réseaux et les systèmes</strong> : VLAN et commutation Cisco, services DHCP/DNS, serveurs Linux, supervision avec Nagios et LibreNMS. En stage à l'ESSEC, j'ai déployé des postes, géré des comptes Active Directory et assuré le support N1.</p>
+            <p>Aujourd'hui, le <strong>cloud</strong> m'attire : c'est le prolongement naturel de l'infrastructure que j'apprends à administrer. C'est le domaine dans lequel je veux progresser pendant mon alternance.</p>
+            <p>Objectif : progresser vite, apprendre au contact des pros et apporter de l'énergie à une équipe infrastructure, cloud ou IT.</p>
         </div>
         <div class="about-stats">
-            <div class="glass stat-card"><div class="stat-num" data-count="12">0</div><div class="stat-label">semaines de roadmap</div></div>
-            <div class="glass stat-card"><div class="stat-num" data-count="20" data-suffix="+">0</div><div class="stat-label">machines en lab</div></div>
-            <div class="glass stat-card"><div class="stat-num" data-count="6" data-suffix="+">0</div><div class="stat-label">outils maîtrisés</div></div>
+            <div class="glass stat-card"><div class="stat-num" data-count="2">0</div><div class="stat-label">stages en DSI</div></div>
+            <div class="glass stat-card"><div class="stat-num" data-count="3">0</div><div class="stat-label">projets infra</div></div>
+            <div class="glass stat-card"><div class="stat-num" data-count="15" data-suffix="+">0</div><div class="stat-label">technologies pratiquées</div></div>
             <div class="glass stat-card"><div class="stat-num" data-count="100" data-suffix="%">0</div><div class="stat-label">motivation</div></div>
         </div>
     </div>
@@ -526,47 +526,47 @@
 
 <!-- COMPÉTENCES -->
 <section class="block reveal" id="competences">
-    <div class="section-label">// arsenal</div>
-    <h2 class="section-title">Mon arsenal technique</h2>
-    <p class="section-desc">Des compétences en constante évolution, de la sécurité offensive au réseau, en passant par le scripting et les fondamentaux système.</p>
+    <div class="section-label">// stack</div>
+    <h2 class="section-title">Mes compétences techniques</h2>
+    <p class="section-desc">Des fondamentaux réseau et système acquis en BTS et en stage, et le cloud comme prochaine étape.</p>
 
     <div class="skills-grid">
         <div class="glass skill-card">
             <span class="glow"></span>
-            <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-            <h3>Sécurité offensive</h3>
-            <p>Méthodologie de pentest : reconnaissance, énumération, exploitation et post-exploitation sur machines vulnérables.</p>
-            <div class="skill-tags"><span class="skill-tag">Recon</span><span class="skill-tag">Énumération</span><span class="skill-tag">Exploitation</span><span class="skill-tag">Privesc</span><span class="skill-tag">OWASP</span></div>
+            <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></div>
+            <h3>Réseaux &amp; protocoles</h3>
+            <p>Adressage, commutation, segmentation et services réseau, pratiqués sur équipements Cisco.</p>
+            <div class="skill-tags"><span class="skill-tag">TCP/IP</span><span class="skill-tag">IPv6</span><span class="skill-tag">VLAN</span><span class="skill-tag">STP/PVST</span><span class="skill-tag">EtherChannel</span><span class="skill-tag">DHCP</span><span class="skill-tag">DNS</span><span class="skill-tag">DMZ</span><span class="skill-tag">VPN</span></div>
         </div>
 
         <div class="glass skill-card">
             <span class="glow"></span>
-            <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 17l6-6-6-6"/><path d="M12 19h8"/></svg></div>
-            <h3>Outils & frameworks</h3>
-            <p>Prise en main des outils standards du pentest pour le scan, l'interception et le test d'authentification.</p>
-            <div class="skill-tags"><span class="skill-tag">Nmap</span><span class="skill-tag">Burp Suite</span><span class="skill-tag">Metasploit</span><span class="skill-tag">Wireshark</span><span class="skill-tag">Hydra</span><span class="skill-tag">John</span></div>
+            <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+            <h3>Supervision</h3>
+            <p>Surveillance d'équipements et de services : agents, requêtes SNMP et outils de monitoring.</p>
+            <div class="skill-tags"><span class="skill-tag">Nagios</span><span class="skill-tag">NRPE</span><span class="skill-tag">NSClient++</span><span class="skill-tag">SNMP</span><span class="skill-tag">LibreNMS</span><span class="skill-tag">Centreon</span></div>
         </div>
 
         <div class="glass skill-card">
             <span class="glow"></span>
             <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 8l3 3-3 3M13 14h5"/></svg></div>
-            <h3>Linux & systèmes</h3>
-            <p>Aisance en ligne de commande, administration de base, Kali Linux et virtualisation pour monter mes labs.</p>
-            <div class="skill-tags"><span class="skill-tag">Kali</span><span class="skill-tag">Bash</span><span class="skill-tag">VMware 17</span><span class="skill-tag">Windows</span></div>
+            <h3>Systèmes &amp; services</h3>
+            <p>Administration Windows et Linux, annuaire, messagerie et gestion de parc.</p>
+            <div class="skill-tags"><span class="skill-tag">Linux</span><span class="skill-tag">Windows</span><span class="skill-tag">Active Directory</span><span class="skill-tag">Postfix</span><span class="skill-tag">Dovecot</span><span class="skill-tag">GLPI</span><span class="skill-tag">VMware 17</span></div>
         </div>
 
         <div class="glass skill-card">
             <span class="glow"></span>
-            <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></div>
-            <h3>Réseaux & protocoles</h3>
-            <p>Maîtrise des fondamentaux : adressage, routage, segmentation et analyse de trafic au cœur de toute attaque réseau.</p>
-            <div class="skill-tags"><span class="skill-tag">TCP/IP</span><span class="skill-tag">DNS</span><span class="skill-tag">DHCP</span><span class="skill-tag">ARP</span><span class="skill-tag">VLAN</span><span class="skill-tag">ICMP</span></div>
+            <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></div>
+            <h3>Cloud (en apprentissage)</h3>
+            <p>Le domaine que je veux développer en alternance : services cloud, conteneurs et automatisation de l'infrastructure.</p>
+            <div class="skill-tags"><span class="skill-tag">Azure</span><span class="skill-tag">AWS</span><span class="skill-tag">Docker</span><span class="skill-tag">Infrastructure as Code</span></div>
         </div>
 
         <div class="glass skill-card">
             <span class="glow"></span>
             <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h1M16 3h1a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-1M9 12h6"/></svg></div>
-            <h3>Scripting & dev</h3>
+            <h3>Scripting &amp; dev</h3>
             <p>Automatisation de tâches et écriture de petits outils. Bases solides en programmation, toujours en train d'apprendre.</p>
             <div class="skill-tags"><span class="skill-tag">Python</span><span class="skill-tag">Bash</span><span class="skill-tag">JavaScript</span></div>
         </div>
@@ -575,37 +575,35 @@
             <span class="glow"></span>
             <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
             <h3>Soft skills</h3>
-            <p>Qualités forgées sur le terrain : un pentester doit communiquer ses résultats aussi bien qu'il les trouve.</p>
+            <p>Qualités forgées sur le terrain, du support utilisateur au service en forte affluence.</p>
             <div class="skill-tags"><span class="skill-tag">Communication</span><span class="skill-tag">Autonomie</span><span class="skill-tag">Rigueur</span><span class="skill-tag">Esprit d'équipe</span><span class="skill-tag">Gestion du stress</span></div>
         </div>
     </div>
 </section>
 
-<!-- LAB & PROGRESSION -->
+<!-- PROJETS & ROADMAP CLOUD -->
 <section class="block reveal" id="lab">
-    <div class="section-label">// montée en compétences</div>
-    <h2 class="section-title">Mon lab & ma progression</h2>
-    <p class="section-desc">Je suis une roadmap structurée de 12 piliers de la cybersécurité — théorie, lab pratique et auto-évaluation. Voici où j'en suis (niveaux auto-évalués, en évolution constante).</p>
+    <div class="section-label">// projets</div>
+    <h2 class="section-title">Mes projets &amp; cap sur le cloud</h2>
+    <p class="section-desc">Ce que j'ai déjà mis en place en BTS et en stage, et les prochaines étapes qui me mènent vers le cloud.</p>
 
     <div class="lab-grid">
-        <div class="glass progress-panel">
-            <h3>📊 Niveau par domaine</h3>
-            <div class="progress-item"><div class="progress-top"><span class="name">Réseaux & protocoles</span><span class="pct">75%</span></div><div class="progress-bar"><div class="progress-fill" data-pct="75"></div></div></div>
-            <div class="progress-item"><div class="progress-top"><span class="name">Linux & ligne de commande</span><span class="pct">50%</span></div><div class="progress-bar"><div class="progress-fill" data-pct="50"></div></div></div>
-            <div class="progress-item"><div class="progress-top"><span class="name">Reconnaissance & scanning</span><span class="pct">60%</span></div><div class="progress-bar"><div class="progress-fill" data-pct="60"></div></div></div>
-            <div class="progress-item"><div class="progress-top"><span class="name">Web (OWASP / Burp)</span><span class="pct">20%</span></div><div class="progress-bar"><div class="progress-fill" data-pct="20"></div></div></div>
-            <div class="progress-item"><div class="progress-top"><span class="name">Exploitation & Metasploit</span><span class="pct">20%</span></div><div class="progress-bar"><div class="progress-fill" data-pct="20"></div></div></div>
-            <div class="progress-item"><div class="progress-top"><span class="name">Scripting & automatisation</span><span class="pct">40%</span></div><div class="progress-bar"><div class="progress-fill" data-pct="40"></div></div></div>
+        <div class="glass roadmap">
+            <h3>🛠️ Projets réalisés</h3>
+            <div class="road-item"><div class="road-check done">✓</div><div class="road-text"><div class="rt-title">Supervision Nagios</div><div class="rt-sub">Agents NRPE (Linux) et NSClient++ (Windows) · snmpwalk / snmpget · découverte de Centreon</div></div></div>
+            <div class="road-item"><div class="road-check done">✓</div><div class="road-text"><div class="rt-title">Serveur de messagerie Linux</div><div class="rt-sub">Postfix (SMTP) · Dovecot (IMAP)</div></div></div>
+            <div class="road-item"><div class="road-check done">✓</div><div class="road-text"><div class="rt-title">Réseau Cisco</div><div class="rt-sub">VLAN · STP/PVST · EtherChannel · IPv4/IPv6 · DHCP · DNS</div></div></div>
+            <div class="road-item"><div class="road-check done">✓</div><div class="road-text"><div class="rt-title">Déploiement de postes (stage ESSEC)</div><div class="rt-sub">KACE · boot PXE · Active Directory · GLPI</div></div></div>
+            <div class="road-item"><div class="road-check done">✓</div><div class="road-text"><div class="rt-title">Supervision réseau (stage actuel)</div><div class="rt-sub">LibreNMS · SNMP</div></div></div>
         </div>
 
         <div class="glass roadmap">
-            <h3>🗺️ Roadmap pentest (12 semaines)</h3>
-            <div class="road-item"><div class="road-check done">✓</div><div class="road-text"><div class="rt-title">Fondamentaux réseau</div><div class="rt-sub">TCP/IP · DNS · Wireshark</div></div></div>
-            <div class="road-item"><div class="road-check done">✓</div><div class="road-text"><div class="rt-title">Linux & systèmes</div><div class="rt-sub">Kali · Bash · permissions</div></div></div>
-            <div class="road-item"><div class="road-check doing">▶</div><div class="road-text"><div class="rt-title">Reconnaissance & énumération</div><div class="rt-sub">Nmap · gobuster · OSINT — en cours</div></div></div>
-            <div class="road-item"><div class="road-check doing">▶</div><div class="road-text"><div class="rt-title">Vulnérabilités web</div><div class="rt-sub">OWASP Top 10 · Burp Suite — en cours</div></div></div>
-            <div class="road-item"><div class="road-check todo">○</div><div class="road-text"><div class="rt-title">Exploitation & privesc</div><div class="rt-sub">Metasploit · escalade de privilèges</div></div></div>
-            <div class="road-item"><div class="road-check todo">○</div><div class="road-text"><div class="rt-title">Active Directory & rapport</div><div class="rt-sub">AD · rédaction de rapport de pentest</div></div></div>
+            <h3>☁️ Prochaines étapes vers le cloud</h3>
+            <div class="road-item"><div class="road-check done">✓</div><div class="road-text"><div class="rt-title">Fondamentaux réseau &amp; systèmes</div><div class="rt-sub">TCP/IP · Linux · Windows · virtualisation</div></div></div>
+            <div class="road-item"><div class="road-check todo">○</div><div class="road-text"><div class="rt-title">Fondamentaux du cloud</div><div class="rt-sub">Modèles IaaS / PaaS / SaaS · Azure ou AWS</div></div></div>
+            <div class="road-item"><div class="road-check todo">○</div><div class="road-text"><div class="rt-title">Conteneurs</div><div class="rt-sub">Docker · déploiement d'applications</div></div></div>
+            <div class="road-item"><div class="road-check todo">○</div><div class="road-text"><div class="rt-title">Automatisation</div><div class="rt-sub">Scripts Bash / Python · Infrastructure as Code</div></div></div>
+            <div class="road-item"><div class="road-check todo">○</div><div class="road-text"><div class="rt-title">Alternance infra / cloud</div><div class="rt-sub">Objectif : rentrée septembre 2027</div></div></div>
         </div>
     </div>
 </section>
@@ -614,7 +612,7 @@
 <section class="block reveal" id="experience">
     <div class="section-label">// parcours</div>
     <h2 class="section-title">Expérience professionnelle</h2>
-    <p class="section-desc">De mon stage en support IT à l'ESSEC aux expériences terrain : rigueur, autonomie et sens du service — des qualités qui font la différence en équipe IT & sécurité.</p>
+    <p class="section-desc">De mon stage en support IT à l'ESSEC aux expériences terrain : rigueur, autonomie et sens du service — des qualités qui font la différence en équipe IT.</p>
 
     <div class="timeline">
         <div class="glass timeline-item featured">
@@ -668,7 +666,7 @@
 <section class="block reveal" id="formation">
     <div class="section-label">// cursus</div>
     <h2 class="section-title">Parcours académique</h2>
-    <p class="section-desc">Un cursus qui m'a conduit vers le numérique, l'informatique et la cybersécurité.</p>
+    <p class="section-desc">Un cursus qui m'a conduit vers le numérique, l'informatique et les infrastructures.</p>
 
     <div class="formation-grid">
         <div class="glass formation-card">
@@ -707,7 +705,7 @@
 <section class="contact-section reveal" id="contact">
     <div class="section-label">// ./contact</div>
     <h2 class="section-title">Travaillons ensemble</h2>
-    <p class="section-desc">Une question, un projet, une opportunité en cybersécurité ? Je suis toujours partant pour échanger.</p>
+    <p class="section-desc">Une question, un projet, une alternance en infra ou cloud ? Je suis toujours partant pour échanger.</p>
 
     <div class="contact-grid">
         <a href="mailto:clement.bassinah@gmail.com" class="glass contact-card">
@@ -953,7 +951,7 @@ window.addEventListener('scroll', () => {
 (function(){
   const el = document.getElementById('roleType');
   if (!el) return;
-  const roles = ['./pentester --in-training', 'Étudiant BTS SIO', 'Sécurité offensive', 'Réseaux & Systèmes', 'Linux enthusiast'];
+  const roles = ['Étudiant BTS SIO SISR', 'Réseaux & Systèmes', 'Supervision', './cloud --next-step', 'Alternance sept. 2027'];
   let ri=0, ci=0, del=false;
   function tick(){
     const w = roles[ri];
